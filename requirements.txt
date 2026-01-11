@@ -1,0 +1,9 @@
+# 基础依赖 - 运行经典生命游戏
+pygame>=2.0.0
+
+# 可学习元胞自动机实验依赖（try.ipynb）
+numpy>=1.19.0
+matplotlib>=3.3.0
+scipy>=1.5.0
+jupyter>=1.0.0
+
